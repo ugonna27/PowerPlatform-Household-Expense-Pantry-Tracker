@@ -28,7 +28,7 @@ Connected Power BI Desktop directly to SharePoint Online, cleaned system metadat
 ````dax
 Total spend = SUM(Household_Tracker_Sample[Amount])
 Items to Restock = CALCULATE(COUNTROWS(Household_Tracker_Sample), Household_Tracker_Sample[StockStatus]) with a filter applied for only 'Low Stock' and 'Out of Stock' items.
-
+````
 ### Repository Contents
 * 'Household_Tracker App.msapp' - Exported Power Apps Canvas App package
 * 'Power BI report' - Power BI desktop report with Power Query steps and DAX measures.
