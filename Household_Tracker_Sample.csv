@@ -1,0 +1,31 @@
+ItemName,Category,Amount,PurchaseDate,StockStatus,NeedsRestock
+Bag of Rice (50kg),Groceries,78000,2026-10-02,In Stock,No
+Prepaid Electricity Token,Utilities,35000,2026-10-03,N/A (Bill),No
+Laundry Detergent (2kg),Household,4800,2026-10-04,Low Stock,Yes
+Cooking Gas Refill (12.5kg),Utilities,15500,2026-10-05,In Stock,No
+Vegetable Oil (5L),Groceries,16500,2026-10-06,In Stock,No
+Toilet Paper (Pack of 10),Household,5200,2026-10-08,Out of Stock,Yes
+Chicken (Whole Frozen),Groceries,8500,2026-10-10,Low Stock,Yes
+Home Fiber Internet Subscription,Utilities,22000,2026-10-12,N/A (Bill),No
+Dishwashing Liquid (1L),Household,2100,2026-10-14,In Stock,No
+Crate of Eggs (30 pcs),Groceries,5800,2026-10-15,Low Stock,Yes
+LAWMA Waste Disposal Bill,Utilities,4000,2026-10-17,N/A (Bill),No
+Insecticide Spray (2 Cans),Household,4600,2026-10-19,In Stock,No
+Tomatoes & Peppers (Basket),Groceries,12000,2026-10-21,Out of Stock,Yes
+LED Lightbulbs (Pack of 4),Household,3600,2026-10-23,In Stock,No
+Beans (Oloyin - 1 Paint Bucket),Groceries,6500,2026-10-25,In Stock,No
+Bleach & Disinfectant,Household,3200,2026-11-01,Low Stock,Yes
+Prepaid Electricity Token,Utilities,40000,2026-11-02,N/A (Bill),No
+Garri (Yellow - 1 Paint Bucket),Groceries,3800,2026-11-04,In Stock,No
+Bathing Soap (Pack of 6),Household,4500,2026-11-06,In Stock,No
+Plantain & Yam Tubers,Groceries,14000,2026-11-08,In Stock,No
+Cooking Gas Refill (12.5kg),Utilities,16000,2026-11-10,Low Stock,Yes
+Trash Bags (Roll of 30),Household,2500,2026-11-12,Out of Stock,Yes
+Milk & Milo Refill Pack,Groceries,11200,2026-11-14,In Stock,No
+Home Fiber Internet Subscription,Utilities,22000,2026-11-15,N/A (Bill),No
+Toothpaste & Toothbrushes,Household,3400,2026-11-17,In Stock,No
+Spaghetti & Indomie Carton,Groceries,18500,2026-11-19,In Stock,No
+AA Alkaline Batteries (Pack of 4),Household,2800,2026-11-21,Low Stock,Yes
+Bread & Butter,Groceries,3200,2026-11-24,Out of Stock,Yes
+Drinking Water Dispenser Refills (4x),Utilities,4800,2026-11-26,Low Stock,Yes
+Paper Towels & Kitchen Foil,Household,4100,2026-11-28,In Stock,No
